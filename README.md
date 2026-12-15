@@ -13,6 +13,6 @@ Update order and customer records with August 2021 data.
 
 **Outputs:** Orders_Updated.xlsx, Customers_Updated.xlsx
 
-**Video:** [Watch walkthrough](YOUTUBE_LINK)
+**Video:** [Watch walkthrough](https://youtu.be/mj1cdx3yMpc)
 
 *Data files are course material and are not included.*
